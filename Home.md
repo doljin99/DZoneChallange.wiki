@@ -1,3 +1,3 @@
 Welcome to the DZoneChallange wiki!
 
-![Windows Form](C:\Users\Win7\Documents\Splurth.png)
+![Windows Form](D:\FDrive\Docu\djkim\backup20100407\내문서\경력사항\Splurth.jpg)
